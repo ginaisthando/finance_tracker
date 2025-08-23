@@ -7,10 +7,10 @@
 ![Status](https://img.shields.io/badge/Status-Active-success)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-![Repo Size](https://img.shields.io/github/repo-size/ginaisthando/finance-tracker)
-![Last Commit](https://img.shields.io/github/last-commit/ginaisthando/finance-tracker)
-![Open Issues](https://img.shields.io/github/issues/ginaisthando/finance-tracker)
-![Stars](https://img.shields.io/github/stars/ginaisthando/finance-tracker?style=social)
+![Repo Size](https://img.shields.io/github/repo-size/ginaisthando/finance_tracker)
+![Last Commit](https://img.shields.io/github/last-commit/ginaisthando/finance_tracker)
+![Open Issues](https://img.shields.io/github/issues/ginaisthando/finance_tracker)
+![Stars](https://img.shields.io/github/stars/ginaisthando/finance_tracker?style=social)
 
 A modern, responsive **web application** for tracking personal income and expenses with **interactive charts** and **secure authentication**.  
 
